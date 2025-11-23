@@ -1,12 +1,20 @@
 
 import './App.css'
+import Cart from './components/Cart'
+import ProductList from './components/ProductList'
+import { CartProvider } from './context/CartContext'
 
 function App() {
   
 
   return (
    <>
-   <h1>Hello</h1>
+     <CartProvider>
+      <div style={{ display: "flex", gap: "40px" }}>
+        <ProductList />
+        <Cart />
+      </div>
+    </CartProvider>
    </>
   )
 }
